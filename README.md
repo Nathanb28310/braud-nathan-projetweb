@@ -12,3 +12,5 @@ Auteur : Nathan Braud
 ## Texte 
 
 Reprendre certaines phrases et statistiques du Readme de [The Tower](https://github.com/Nathanb28310/The-Tower) 
+
+![croquis](img/Croquis%20site%20The%20Tower.png)
