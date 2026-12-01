@@ -19,11 +19,188 @@
                 <li><a href="monstres&boss.html">Monstres & Boss</a></li>
             </ul>
         </nav>
-        <hr>
     </header>
+
     <main>
-        <h1>FAIRE COMME LA PAGE DE PERSONNAGES</h1>
+        <hr>
+        <h1>Monstres & Boss</h1>
+        <hr>
+        <p>Dans The Tower, vous allez devoir affronter des monstres et des boss aussi terrifiants les uns que les autres
+            !</p>
+        <hr>
+        <h2>Présentation des monstres</h2>
+        <details>
+            <summary>Gobelin</summary>
+            <p><u>Effet :</u> pas d'effet pour ce monstre.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 40</li>
+                    <li>Attaque : 6</li>
+                    <li>XP : 15</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>Ogre</summary>
+            <p><u>Effet :</u> 50% de chance de charger une attaque qui fait +20 dégâts.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 80</li>
+                    <li>Attaque : 10</li>
+                    <li>XP : 30</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>Araignée</summary>
+            <p><u>Effet :</u> 20% de chance de bloquer le joueur pendant 1 tour.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 45</li>
+                    <li>Attaque : 8</li>
+                    <li>XP : 20</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>Squelette</summary>
+            <p><u>Effet :</u> 35% de chance d'esquiver l'attaque du joueur.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 30</li>
+                    <li>Attaque : 11</li>
+                    <li>XP : 25</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>Sorcière</summary>
+            <p><u>Effet :</u> 20% de chance d'empoisonner le joueur (qui enlève 5% de la vie max jusqu'à la fin du
+                combat).</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 60</li>
+                    <li>Attaque : 10</li>
+                    <li>XP : 25</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>Golem</summary>
+            <p><u>Effet :</u> baisse de 10% l'attaque du joueur par tour.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 100</li>
+                    <li>Attaque : 16</li>
+                    <li>XP : 50</li>
+                </ul>
+            </details>
+        </details>
+
+        <h2>Présentation des boss</h2>
+        <details>
+            <summary>Roi Vampire</summary>
+            <p><u>Effet :</u> son attaque le soigne de 30% de ses dégâts et met du saignement (15%) ignore tous les
+                dégâts un tour sur deux.</p>
+            <p><u>Contrat :</u> le joueur ignore une attaque tout les 7 tours mais il perd 5% de sa vie tous les 3
+                tours.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 150 (+30*le niveau du joueur)</li>
+                    <li>Attaque : 8 (+1.2*le niveau du joueur)</li>
+                    <li>XP : 100 (+35*le niveau du joueur)</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>La Liche</summary>
+            <p><u>Effet :</u> son attaque le soigne du même montant que ses dégâts, ne peut pas se faire one shoot, à sa
+                mort il revient à la vie pendant 2 tours.</p>
+            <p><u>Contrat :</u> le joueur se soigne du même montant que la moitié de ses dégâts, mais perd 50% de sa
+                vie.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 200 (+35*le niveau du joueur)</li>
+                    <li>Attaque : 10 (+1.4*le niveau du joueur)</li>
+                    <li>XP : 150 (+40*le niveau du joueur)</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>Golem en adamantium</summary>
+            <p><u>Effet :</u> il a de la vie aberrante, n'attaque même pas il renvoie 50% des dégâts du joueur qu'il a
+                stocké au troisième tour.</p>
+            <p><u>Contrat :</u> le joueur double sa vie mais inflige 50% de dégâts en moins, il a un renvoie 50% des
+                dégâts et les dégâts appliquée active également l'effet de la classe.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 350 (+60*le niveau du joueur)</li>
+                    <li>Attaque : Non précisée (X)</li>
+                    <li>XP : 250 (+45*le niveau du joueur)</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>Titik l'enfant rapide</summary>
+            <p><u>Effet :</u> il joue avant toi et joue deux fois d'affilée tous les deux tours, le premier tours il ne
+                fait rien et t'observe, il copie chacune de tes attaques mais les reproduit deux fois avec l'effet de ta
+                classe.</p>
+            <p><u>Contrat :</u> le joueur aura un effet d'une autre classe qu'il aura choisie tous les 3 tours, en
+                échange les ennemis joueront toujours un tours de plus que lui tous les deux tours. / le joueur gagne 1
+                PA mais le prix des objets augmentent de 1 PA et le soin de la jauge de PA est divisé par 2.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 250 (+40*le niveau du joueur)</li>
+                    <li>Attaque : 12 (+1.6*le niveau du joueur)</li>
+                    <li>XP : 350 (+50*le niveau du joueur)</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>Le Salopard</summary>
+            <p><u>Effet :</u> il a 50% de chance d'esquiver ton attaque mais il ne te met pas de dégât. Si il te touche
+                tu a 50% de chance de perdre 20% de ta barre d'XP.</p>
+            <p><u>Contrat :</u> le joueur gagne 50% moins d'XP, mais il gagne la possibilité d'échanger I'XP de sa barre
+                contre de la vie (si sa barre est remplie à 80%, il peut échanger cela contre 40% de vie). / le joueur
+                gagne la capacité Vente d'expérience: peut vendre 25% de sa barre d'XP contre 30% de vie, mais il gagne
+                35% d'XP en moins.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : 400 (+50*le niveau du joueur)</li>
+                    <li>Attaque : Non précisée (X)</li>
+                    <li>XP : 500 (+60*le niveau du joueur)</li>
+                </ul>
+            </details>
+        </details>
+        <details>
+            <summary>Nathan/Paul</summary>
+            <p><u>Effet :</u> deux boss avec les mêmes attaques et effets que leur classe respective. Ils ont les stats
+                de leur classe au même niveau que le joueur.</p>
+            <p><u>Contrat :</u> tu peux échanger de classe pour prendre la classe du boss battu.</p>
+            <details>
+                <summary><u>Statistiques</u></summary>
+                <ul>
+                    <li>Point de vie : Statistiques de la classe au niveau du joueur</li>
+                    <li>Attaque : Statistiques de la classe au niveau du joueur</li>
+                    <li>XP : 700 (+70*le niveau du joueur)</li>
+                </ul>
+            </details>
+        </details>
+
         <img src="img/ma_pp.jpeg" alt="photo de profil de NB Games" width="150">
     </main>
+
 </body>
+
 </html>
