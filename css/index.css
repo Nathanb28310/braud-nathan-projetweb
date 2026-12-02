@@ -1,0 +1,15 @@
+@font-face {
+    font-family: "font-retro";
+    src: url(../font/determination.ttf);
+}
+
+body {
+    font-family: "font-retro", Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
