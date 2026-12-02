@@ -58,28 +58,53 @@
       <h2>Tarifs</h2>
       <!-- À toi 2 -->
       <table>
-        <tr>
-          <td>Public</td>
-          <td>Quand ?</td>
-          <td>Prix</td>
-        </tr>
-        <tr>
-          <td>Plein tarif</td>
+        <caption>Prix d'une place, toutes séances</caption>
+        <thead>
+          <tr>
+          <th scope="col">Public</th>
+          <th scope="col">Quand ?</th>
+          <th scope="col">Prix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <th scope="row">Plein tarif</th>
           <td>Tous les jours</td>
-          <td>9 €</td>
-        </tr>
+          <td><span class="prix">9 €</span></td>
+        
         <tr>
-          <td>Étudiant</td>
+          <th scope="row">Étudiant</th>
           <td>Du lundi au jeudi</td>
-          <td>5 €</td>
+          <td><span class="prix">5 €</span></td>
         </tr>
         <tr>
-          <td>Moins de 14 ans</td>
+          <th scope="row">Moins de 14 ans</th>
           <td>Tous les jours</td>
-          <td>4,50 €</td>
+          <td><span class="prix">4,50 €</span></td>
         </tr>
+      </tbody>  
       </table>
     </section>
+
+        <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th, td {
+        border: 1px solid #ccc;
+        padding: 0.5rem;
+        text-align: left;
+      }
+      caption {
+        caption-side: top;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+      }
+      .prix {
+        background-color: yellow;
+        font-weight: bold;
+      }
+    </style>
 
     <section id="reservation">
       <h2>Réserver</h2>
