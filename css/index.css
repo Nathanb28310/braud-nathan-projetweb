@@ -13,3 +13,7 @@ select,
 textarea {
   font-family: inherit;
 }
+
+main > h1 {
+    text-align: center;
+}
