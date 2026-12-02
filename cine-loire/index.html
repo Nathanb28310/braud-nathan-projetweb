@@ -166,6 +166,33 @@
       }
     </style>
 
+  <script>
+    const form = document.querySelector('form');
+    const submitButton = document.querySelector('button[type="submit"]');
+    const resetButton = document.querySelector('button[type="reset"]');
+
+    submitButton.addEventListener('click', (event) => {
+      event.preventDefault();
+      const nom = document.getElementById('nom').value;
+      const email = document.getElementById('email').value;
+      const date = document.getElementById('date').value;
+      const places = document.getElementById('places').value;
+      const message = document.getElementById('message').value;
+
+      if (!nom || !email || !date || !places) {
+        alert('Veuillez remplir tous les champs obligatoires.');
+        return;
+      }
+
+      alert(`Réservation confirmée pour ${nom} le ${date} pour ${places} place(s).`);
+      form.reset();
+    });
+
+    resetButton.addEventListener('click', () => {
+      form.reset();
+    });
+  </script>
+
     <aside id="faq">
       <h2>Le saviez-vous ?</h2>
       <p>Le Ciné Loire est une salle associative de 120 places, ouverte depuis 1987 et tenue par des bénévoles.</p>
