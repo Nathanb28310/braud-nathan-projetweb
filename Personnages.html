@@ -12,7 +12,6 @@
 <body>
     <header>
         <h1>The Tower</h1>
-        <hr>
         <nav>
             <ul>
                 <li><a href="index.html">Accueil</a></li>
@@ -33,9 +32,10 @@
         <h2>Présentation des 4 classes</h2>
 
         <!--Classe de Nathan-->
-        <details>
-            <summary>Nathan</summary>
-            <article>
+        <article class="grille-1-par-1">
+        <img src="img/arme_Nathan.png" alt="arme de Nathan" width="50">
+        <details class="classes">
+            <summary class="perso">Nathan</summary>
             <ul>
                 <p>Nathan est un combattant polyvalent orienté saignement et contre-attaque, qui alterne entre deux
                     armes selon
@@ -63,20 +63,23 @@
                     <ul>
                         <li>Points de vie : 100 (+25/niveau)</li>
                         <li>Attaque (katana) : 5 (+1.5/niveau)</li>
-                        <li>Attaque (dague) : 3</li>
+                        <li>Attaque (dague) : 3 (+1.5/niveau)</li>
                         <li>Saignement (katana) : 30%</li>
                         <li>Saignement (dague) : 50%</li>
                     </ul>
                 </details>
             </ul>
-            </article>
+            
         </details>
+        </article>
         <br>
 
         <!--Classe de Paul-->
-        <details>
-            <summary>Paul</summary>
-            <article>
+        <article class="grille-1-par-1">
+        <img src="img/arme_Paul.png" alt="arme de Paul" width="50">    
+        <details class="classes">
+            <summary class="perso">Paul</summary>
+            
             <ul>
                 <p>Paul incarne le profil haut risque / haute volatilité, centré sur la chance et les multiplicateurs de
                     dégâts.
@@ -102,18 +105,18 @@
                     </ul>
                 </details>
             </ul>
-            </article>
         </details>
+        </article>
         <br>
 
         <!--Classe de Baptiste-->
-        <details>
-            <summary>Baptiste</summary>
-            <article>
+        <article class="grille-1-par-1">
+        <img src="img/arme_Baptiste.png" alt="arme de Baptiste" width="50">
+        <details class="classes">
+            <summary class="perso">Baptiste</summary>
             <ul>
                 <p>Baptiste est un collecteur d'âmes tactique qui adapte ses ressources aux monstres affrontés.</p>
-                <p><u>Mécanique principale :</u> à chaque tour, il a 50 % de chance de doubler ses dégâts ou de les
-                    diviser par 2.</p>
+                <p><u>Mécanique principale :</u> chaque ennemi vaincu rapporte son âme (stock maximum de 3 âmes), qu'il peut consommer pour regagner 15 % de PV et récupérer 1 PA, ou sacrifier pour activer un effet.</p>
                 <h3><strong><u>Compétences :</u></strong></h3>
                 <details>
                     <summary><u>Collection d’âme : (dans la limite de 3 âmes stockées + 1 ou 2 PA)</u></summary>
@@ -131,7 +134,7 @@
                     <summary><u>Copieur :</u></summary>
                     <p>Baptiste prend la capacité immédiatement (1 fois par combat, mais ne récupère pas la capacité en
                         tuant le
-                        monstre + 2 PA).</p>
+                        monstre, 2 PA).</p>
                 </details>
                 <details>
                     <summary><u>Statistiques :</u></summary>
@@ -141,14 +144,15 @@
                     </ul>
                 </details>
             </ul>
-            </article>
         </details>
+        </article>
         <br>
 
         <!--Classe de Maëlle-->
-        <details>
-            <summary>Maëlle</summary>
-            <article>
+        <article class="grille-1-par-1">
+        <img src="img/arme_Maëlle.png" alt="arme de Maëlle" width="50">
+        <details class="classes">
+            <summary class="perso">Maëlle</summary>
             <ul>
                 <p>Maëlle est une prêtresse axée sur la survie, la conversion de dégâts et les effets aléatoires
                     puissants.</p>
@@ -174,13 +178,9 @@
                         <li>Attaque : 4 (+1/niveau)</li>
                     </u>
                 </details>
-            </ul>
-            </article>
+            </ul>       
         </details>
-        <img src="img/arme_Nathan.png" alt="arme de Nathan" width="50">
-        <img src="img/arme_Paul.png" alt="arme de Paul" width="50">
-        <img src="img/arme_Baptiste.png" alt="arme de Baptiste" width="50">
-        <img src="img/arme_Maëlle.png" alt="arme de Maëlle" width="50">
+        </article>
     </main>
 
     <footer>
