@@ -58,3 +58,31 @@ main{
    width: 100%;
    border-radius: 10px;
 }
+
+.badge{
+   display: inline-block;
+   padding: 4px;
+   border-radius: 20px;
+   background-color: #ff3d8b;
+   color: white;
+}
+
+.bouton{
+   display: inline-block;
+   padding: 12px 26px;
+   border-radius: 20px;
+   background-color: #00e5ff;
+   color: darkblue;
+   font-weight: bold;
+   text-decoration: non;
+}
+
+.menu, .reseau{
+   list-style: none;
+   padding: 0;
+}
+
+.menu a{
+   color: white;
+   text-decoration: none;
+}
