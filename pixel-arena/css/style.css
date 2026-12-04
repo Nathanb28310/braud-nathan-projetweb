@@ -105,3 +105,23 @@ main{
   display: flex;
   gap: 16px;
 }
+
+.grille{
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 20px;
+}
+
+.tournois{
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 20px;
+   margin-top: 40px;
+}
+
+.bloc{
+   background-color: #1B1638;
+   padding: 16px;
+   border-radius: 16px;
+   border-left: 6px solid pink;
+}
