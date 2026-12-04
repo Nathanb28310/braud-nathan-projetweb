@@ -80,6 +80,16 @@ article {
 a{
     text-decoration: none;
 }
+
+aside{
+    background-image: url(../img/fond-aside.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 14px  ;
+    border-left: 14px solid #4B00EB;
+    text-align: center;
+    color: black ;
+}
 /* ---------- pied de page ---------- */
 
 footer{
