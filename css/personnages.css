@@ -129,16 +129,20 @@ summary { font-weight: bold; cursor : pointer ;}
 
 #Nathan{
     border-left : 14px solid brown;
+    box-shadow: brown 10px 5px 20px;
 }
 
 #Paul{
     border-left : 14px solid yellow;
+    box-shadow: yellow 10px 5px 20px;
 }
 
 #Baptiste{
     border-left : 14px solid skyblue;
+    box-shadow: skyblue 10px 5px 20px;
 }
 
 #Maelle{
-    border-left : 14px solid whitesmoke;
+    border-left : 14px solid white;
+    box-shadow: white 10px 5px 20px;
 }
