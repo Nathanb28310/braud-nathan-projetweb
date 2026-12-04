@@ -1,3 +1,5 @@
+/*---------Improtation et chanchement police---------*/
+
 @font-face {
     font-family: "font-retro";
     src: url(../font/determination.ttf);
@@ -14,6 +16,108 @@ textarea {
   font-family: inherit;
 }
 
-main > h1 {
+
+/* ---------- En-tête et menu ---------- */
+body > header{
+    background-color: #18222F;
+    border: 2px solid #2D6A9F;
+    position : sticky; top: 0; z-index: 10;
+    padding-block: 2px;
+}
+h1, h2 {
     text-align: center;
+    color: brown;
+} 
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex; flex-wrap: wrap; align-items: center;    
+    gap: 14px;
+    justify-content: center;
+    
+}
+nav a {
+    display: inline-block; padding : 10px;
+    background-color: #1E2B3A;
+    border: 2px solid #4E6E8E;
+    color: black;
+    text-decoration: none;
+    border-radius : 999px;
+}
+
+nav a:hover {
+    color: red;
+}
+
+/*------------------*/
+
+
+body {
+    background-color : #17222E;
+    color: black;
+}
+
+article {
+  margin: 48px 0; padding: 20px 24px;
+  background-color: #7A828E;
+  border-radius: 14px;
+  border-left: 14px solid brown;
+    }
+
+.photos {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;               
+  flex-wrap: wrap;    
+  justify-content: center;       
+}
+
+.photos figure {
+  margin: 0;     
+}
+
+
+/* ---------- pied de page ---------- */
+
+footer{
+    background-color: #162230;
+    color: #B8C7D9;
+    border: 2px solid #2D6A9F;
+    text-align: center;
+}
+
+footer > ul {
+    list-style: none;
+    color: brown;
+    
+}
+
+footer > ul > li {
+    display: inline-block; padding : 10px;
+    background-color: #1E2B3A;
+    border: 2px solid #4E6E8E;
+    text-align: center;
+    border-radius: 999px;
+    list-style: none;
+    color: brown;
+}
+
+/* ---------- FAQ ---------- */
+details { background: #fff; border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; }
+summary { font-weight: bold; cursor : pointer ;}
+
+.classes[open] .perso {color: brown;}
+.classes .perso::marker {content: "+ ";}
+.classes[open] .perso::marker {content: "− ";}
+
+.classes{
+    details[open] summary,p,li {color: brown;}
+    details summary::marker {content: "+ ";}
+    details[open] summary::marker {content: "− ";}
+}
+
+.grille-1-par-1{
+    display: flex;
+    align-items: flex-start;
 }
