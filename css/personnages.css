@@ -126,3 +126,19 @@ summary { font-weight: bold; cursor : pointer ;}
     display: flex;
     align-items: flex-start;
 }
+
+#Nathan{
+    border-left : 14px solid brown;
+}
+
+#Paul{
+    border-left : 14px solid yellow;
+}
+
+#Baptiste{
+    border-left : 14px solid skyblue;
+}
+
+#Maelle{
+    border-left : 14px solid whitesmoke;
+}
