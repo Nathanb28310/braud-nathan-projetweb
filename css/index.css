@@ -77,6 +77,9 @@ article {
   margin: 0;     
 }
 
+a{
+    text-decoration: none;
+}
 
 /* ---------- pied de page ---------- */
 
@@ -101,4 +104,9 @@ footer > ul > li {
     border-radius: 999px;
     list-style: none;
     color: brown;
+}
+
+footer a{
+    color: #00e5ff;
+    text-decoration: none;
 }

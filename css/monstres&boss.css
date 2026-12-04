@@ -77,6 +77,10 @@ article {
   margin: 0;     
 }
 
+a{
+    color: #00e5ff;
+    text-decoration: none;
+}
 
 /* ---------- pied de page ---------- */
 
