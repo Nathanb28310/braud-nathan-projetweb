@@ -70,7 +70,8 @@ body {
 }
 
 article {
-  margin: 48px 0; padding: 20px 24px;
+  margin: 48px 24px; 
+  padding: 20px 24px;
   background-color: #7A828E;
   border-radius: 14px;
   color: black;
@@ -144,21 +145,21 @@ summary { font-weight: bold; cursor : pointer ;}
 }
 
 #Nathan{
-    border-left : 14px solid brown;
+    border-color : brown;
     box-shadow: brown 10px 5px 20px;
 }
 
 #Paul{
-    border-left : 14px solid yellow;
+    border-color : yellow;
     box-shadow: yellow 10px 5px 20px;
 }
 
 #Baptiste{
-    border-left : 14px solid skyblue;
+    border-color : skyblue;
     box-shadow: skyblue 10px 5px 20px;
 }
 
 #Maelle{
-    border-left : 14px solid white;
+    border-color : white;
     box-shadow: white 10px 5px 20px;
 }

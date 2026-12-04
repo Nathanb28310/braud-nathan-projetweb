@@ -18,8 +18,14 @@ textarea {
 
 
 /* ---------- En-tête et menu ---------- */
-body > header{
-    background-color: #18222F;
+header{
+    background-image: url(../img/fond-titre.jpg);
+}
+
+header, footer{
+    background-size: cover;
+    background-position: center;
+    /*background-color: #18222F;*/
     border: 2px solid #2D6A9F;
     position : sticky; top: 0; z-index: 10;
     padding-block: 2px;
@@ -37,9 +43,13 @@ nav ul {
     justify-content: center;
     
 }
-nav a {
+nav a{
+    background-image: url(../img/fond-menu-header.jpg);
+    background-size: cover;
+    background-position: center;
+    /*background-color: #1E2B3A;*/
     display: inline-block; padding : 10px;
-    background-color: #1E2B3A;
+    
     border: 2px solid #4E6E8E;
     color: black;
     text-decoration: none;
@@ -54,16 +64,20 @@ nav a:hover {
 
 
 body {
+    background-image: url(../img/fond-monstres.jpg);
     background-color : #17222E;
-    color: black;
+    color: skyblue;
 }
 
 article {
-  margin: 48px 0; padding: 20px 24px;
+  margin: 48px 24px; 
+  padding: 20px 24px;
   background-color: #7A828E;
   border-radius: 14px;
+  color: black;
   border-left: 14px solid brown;
-    }
+  box-shadow: brown 10px 5px 20px;
+}
 
 .photos {
   display: flex;
@@ -82,10 +96,12 @@ a{
     text-decoration: none;
 }
 
+
 /* ---------- pied de page ---------- */
 
 footer{
-    background-color: #162230;
+    background-image: url(../img/fond-footer.jpg);
+    /*background-color: #162230;*/
     color: #B8C7D9;
     border: 2px solid #2D6A9F;
     text-align: center;
@@ -99,6 +115,9 @@ footer > ul {
 
 footer > ul > li {
     display: inline-block; padding : 10px;
+    background-image: url(../img/fond-menu-footer.jpg);
+    background-size: cover;
+    background-position: center;
     background-color: #1E2B3A;
     border: 2px solid #4E6E8E;
     text-align: center;
@@ -108,7 +127,7 @@ footer > ul > li {
 }
 
 /* ---------- FAQ ---------- */
-details { background: #fff; border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; }
+details { border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; }
 summary { font-weight: bold; cursor : pointer ;}
 
 .classes[open] .perso {color: brown;}
@@ -121,7 +140,47 @@ summary { font-weight: bold; cursor : pointer ;}
     details[open] summary::marker {content: "− ";}
 }
 
-.grille-1-par-1{
-    display: flex;
-    align-items: flex-start;
+.monstre-vert-clair{
+    border-color: green;
+    box-shadow: green 10px 5px 20px;
+}
+
+.monstre-vert-fonce{
+    border-color: darkgreen;
+    box-shadow: darkgreen 10px 5px 20px;
+}
+
+.monstre-noir{
+    border-color: black;
+    box-shadow: black 10px 5px 20px;
+}
+
+.monstre-blanc{
+    border-color: white;
+    box-shadow: white 10px 5px 20px;
+}
+
+.monstre-violet{
+    border-color: #4B00EB;
+    box-shadow: #4B00EB 10px 5px 20px;
+}
+
+.monstre-gris{
+    border-color: #303030;
+    box-shadow: #303030 10px 5px 20px;
+}
+
+.monstre-jaune{
+    border-color: yellow;
+    box-shadow: yellow 10px 5px 20px;
+}
+
+.monstre-orange{
+    border-color: orange;
+    box-shadow: orange 10px 5px 20px;
+}
+
+.monstre-rouge-jaune{
+    border-color: brown;
+    box-shadow: yellow 10px 5px 20px;
 }
