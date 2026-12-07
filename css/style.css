@@ -1,0 +1,245 @@
+/*--------- Importation et changement de police ---------*/
+@font-face {
+    font-family: "font-retro";
+    src: url(../font/determination.ttf);
+}
+
+body {
+    font-family: "font-retro", Arial, sans-serif;
+    color: skyblue;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+/* ---------- En-tête et menu ---------- */
+header {
+    background-image: url(../img/fond-titre.jpg);
+}
+
+header,
+footer {
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #2D6A9F;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding-block: 2px;
+}
+
+h1,
+h2 {
+    text-align: center;
+    color: brown;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    justify-content: center;
+}
+
+nav a {
+    background-image: url(../img/fond-menu-header.jpg);
+    background-size: cover;
+    background-position: center;
+    display: inline-block;
+    padding: 10px;
+    border: 2px solid #4E6E8E;
+    color: black;
+    text-decoration: none;
+    border-radius: 999px;
+}
+
+nav a:hover {
+    color: #ff0000;
+}
+
+/* ---------- Fond spécifique par page ---------- */
+body.accueil {
+    background-image: url(../img/fond-accueil.jpg);
+}
+
+body.personnages {
+    background-image: url(../img/fond-classes.jpg);
+}
+
+body.monstres {
+    background-image: url(../img/fond-monstres.jpg);
+}
+
+/* ---------- Contenu ---------- */
+article,
+aside {
+    margin: 48px 24px;
+    padding: 20px 24px;
+    background-color: #7A828E;
+    border-radius: 14px;
+    color: #000000;
+    border-left: 14px solid #a52a2a;
+}
+
+.photos {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.photos figure {
+    margin: 0;
+}
+
+a {
+    color: #00e5ff;
+    text-decoration: none;
+}
+
+/* ---------- Pied de page ---------- */
+footer {
+    background-image: url(../img/fond-footer.jpg);
+    color: #B8C7D9;
+    text-align: center;
+}
+
+footer > ul {
+    list-style: none;
+    color: #a52a2a;
+}
+
+footer > ul > li {
+    display: inline-block;
+    padding: 10px;
+    background-image: url(../img/fond-menu-footer.jpg);
+    background-size: cover;
+    background-position: center;
+    background-color: #1E2B3A;
+    border: 2px solid #4E6E8E;
+    text-align: center;
+    border-radius: 999px;
+    color: #a52a2a;
+}
+
+footer a {
+    color: #00e5ff;
+}
+
+/* ---------- FAQ ---------- */
+details {
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.classes[open] .perso {
+    color: #a52a2a;
+}
+
+.classes .perso::marker {
+    content: "+ ";
+}
+
+.classes[open] .perso::marker {
+    content: "− ";
+}
+
+.classes details[open] summary,
+.classes p,
+.classes li {
+    color: #a52a2a;
+}
+
+.classes details summary::marker {
+    content: "+ ";
+}
+
+.classes details[open] summary::marker {
+    content: "− ";
+}
+
+/* ---------- Personnages ---------- */
+.grille-1-par-1 {
+    display: flex;
+    align-items: flex-start;
+}
+
+#Nathan {
+    border-color: #a62b2b;
+    box-shadow: #a52a2a 10px 5px 20px;
+}
+
+#Paul {
+    border-color: #ffff00;
+    box-shadow: #ffff00 10px 5px 20px;
+}
+
+#Baptiste {
+    border-color: #87ceeb;
+    box-shadow: #87ceeb 10px 5px 20px;
+}
+
+#Maelle {
+    border-color: #ffffff;
+    box-shadow: #ffffff 10px 5px 20px;
+}
+
+/* ---------- Monstres ---------- */
+.monstre-vert-clair {
+    border-color: #008000;
+    box-shadow: #008000 10px 5px 20px;
+}
+
+.monstre-vert-fonce {
+    border-color: #006400;
+    box-shadow: #006400 10px 5px 20px;
+}
+
+.monstre-noir {
+    border-color: #000000;
+    box-shadow: #000000 10px 5px 20px;
+}
+
+.monstre-blanc {
+    border-color: #ffffff;
+    box-shadow: #ffffff 10px 5px 20px;
+}
+
+.monstre-violet {
+    border-color: #4B00EB;
+    box-shadow: #4B00EB 10px 5px 20px;
+}
+
+.monstre-gris {
+    border-color: #303030;
+    box-shadow: #303030 10px 5px 20px;
+}
+
+.monstre-jaune {
+    border-color: #ffff00;
+    box-shadow: #ffff00 10px 5px 20px;
+}
+
+.monstre-orange {
+    border-color: #ffa500;
+    box-shadow: #ffa500 10px 5px 20px;
+}
+
+.monstre-rouge-jaune {
+    border-color: #a52a2a;
+    box-shadow: #ffff00 10px 5px 20px;
+}
