@@ -21,13 +21,11 @@
         font-size: 1.5rem;
     }
 
-    /* Header / footer : plus de "sticky" sur mobile (ils mangent l'écran) */
     header,
     footer {
         position: static;
     }
 
-    /* ----- Menu : boutons empilés pleine largeur ----- */
     nav ul {
         flex-direction: column;
         gap: 8px;
@@ -45,7 +43,6 @@
         font-size: 1.1rem;
     }
 
-    /* ----- Contenu ----- */
     article,
     aside {
         margin: 16px 4px;
@@ -54,14 +51,12 @@
         overflow-wrap: break-word;
     }
 
-    /* Listes moins décalées vers la droite pour gagner de la place */
     article ul,
     article ol,
     aside ul {
         padding-left: 1.2rem;
     }
 
-    /* Ombres colorées supprimées : elles dépassent de l'écran */
     #Nathan,
     #Paul,
     #Baptiste,
@@ -78,14 +73,12 @@
         box-shadow: none;
     }
 
-    /* ----- index.html : photos des créateurs ----- */
     .photos {
         flex-direction: column;
         align-items: center;
         gap: 16px;
     }
 
-    /* ----- personnages.html : image d'arme à gauche, texte à droite ----- */
     .grille-1-par-1 {
         gap: 10px;
     }
@@ -100,7 +93,6 @@
         min-width: 0; /* permet au texte de passer à la ligne au lieu de déborder */
     }
 
-    /* ----- details / summary : zones tactiles confortables ----- */
     details {
         padding: 8px 10px;
     }
@@ -109,7 +101,6 @@
         padding: 8px 0;
     }
 
-    /* ----- Footer : une info par ligne ----- */
     footer > ul {
         padding: 0;
     }
@@ -117,7 +108,7 @@
     footer > ul > li {
         display: block;
         margin: 8px 0;
-        border-radius: 20px; /* 999px donne un rendu bizarre si le texte passe sur 2 lignes */
-        word-break: break-word;
+        border-radius: 20px;
+        word-break: break-word; /*permet au texte de faire un retour a la ligne*/
     }
 }
