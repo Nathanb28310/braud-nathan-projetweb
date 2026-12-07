@@ -1,0 +1,53 @@
+@media (max-width: 768px) {
+
+    p{
+        font-size: 1.2rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav a {
+        width: 90%;
+        text-align: center;
+    }
+
+    article,
+    aside {
+        margin: 16px 8px;
+        padding: 12px;
+        border-left-width: 8px;
+    }
+
+    .photos,
+    .grille-1-par-1 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    figure {
+        text-align: center;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    footer > ul > li {
+        display: block;
+        margin: 8px auto;
+        width: fit-content;
+    }
+}
