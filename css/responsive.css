@@ -1,71 +1,101 @@
-@media (max-width: 768px) {
+@media (max-width: 767px) {
+
     body {
-        font-size: 18px !important;
-        line-height: 1.55 !important;
-        margin: 0 !important;
-        padding: 8px !important;
+        margin: 0;
+        padding: 8px;
+        font-size: 1.1rem;
+        line-height: 1.55;
+        overflow-x: hidden; /* évite le défilement horizontal */
     }
 
+    /* Les images ne dépassent jamais de l'écran */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Titres */
     h1 {
-        font-size: 32px !important;
+        font-size: 2rem;
     }
 
     h2 {
-        font-size: 24px !important;
+        font-size: 1.5rem;
     }
 
-    p,
-    li,
-    a,
-    details,
-    summary,
-    figcaption {
-        font-size: 18px !important;
+    /* En-tête : on le désactive en "sticky" pour ne pas manger l'écran */
+    header,
+    footer {
+        position: static;
     }
 
-    article,
-    aside {
-        margin: 16px 8px !important;
-        padding: 14px !important;
-    }
-
+    /* Menu : boutons empilés sur toute la largeur */
     nav ul {
-        flex-direction: column !important;
-        gap: 8px !important;
+        flex-direction: column;
+        gap: 8px;
+        margin: 8px 0;
+    }
+
+    nav ul li {
+        width: 100%;
     }
 
     nav a {
-        display: block !important;
-        text-align: center !important;
-        padding: 10px 14px !important;
+        display: block;
+        text-align: center;
+        padding: 12px 14px; /* zone tactile confortable (>= 44px) */
+        font-size: 1.1rem;
     }
 
-    .photos img {
-        max-width: 100% !important;
-        height: auto !important;
+    /* Contenu */
+    article,
+    aside {
+        margin: 16px 4px;
+        padding: 14px;
+        border-left-width: 8px;
     }
-}
 
-/* Très petits écrans (<= 480px) */
-@media (max-width: 480px) {
-    body,
-    p,
-    li,
-    a,
-    details,
-    summary,
-    figcaption,
-    .classes p,
-    .classes li,
+    /* Ombres colorées réduites pour ne pas déborder de l'écran */
+    #Nathan,
+    #Paul,
+    #Baptiste,
+    #Maelle,
+    [class^="monstre-"] {
+        box-shadow: none;
+        border-width: 3px;
+        border-style: solid;
+    }
+
+    /* Photos des créateurs */
+    .photos {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    /* Fiches personnages : on passe en colonne */
+    .grille-1-par-1 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Pied de page : une info par ligne */
+    footer > ul {
+        padding: 0;
+    }
+
     footer > ul > li {
-        font-size: 1rem; /* 16px */
+        display: block;
+        margin: 8px 0;
+        word-break: break-word; /* évite que le mail déborde */
     }
 
-    h1 {
-        font-size: 1.75rem;
+    /* Menus déroulants (details / summary) */
+    details {
+        padding: 10px 12px;
     }
 
-    h2 {
-        font-size: 1.35rem;
+    summary {
+        padding: 6px 0;
     }
 }
