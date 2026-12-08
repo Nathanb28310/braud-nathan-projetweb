@@ -1,3 +1,8 @@
+*{
+    transition: all 1s ease;
+}
+
+
 /*--------- Importation et changement de police ---------*/
 @font-face {
     font-family: "font-retro";
@@ -20,6 +25,10 @@ textarea {
 /* ---------- En-tête et menu ---------- */
 header {
     background-image: url(../img/mode-sombre/fond-titre.jpg);
+}
+
+body.light header{
+    background-image: url(../img/mode-clair/fond-titre.jpeg);
 }
 
 header,
@@ -65,36 +74,61 @@ h2 {
     border: 2px solid #4E6E8E;
     color: black;
     text-decoration: none;
-    border-radius: 999px;
-    transition: all 1s ease;
+    border-radius: 25px;
+}
+
+body.light .menu a{
+    background-image: url(../img/mode-clair/fond-menu-header.jpeg);
 }
 
 .menu a:hover {
     color: #ff0000;
 }
 
-#menu-deroulant {
-    background: url(../img/mode-sombre/fond-menu-header.jpg);
+#menu-deroulant, #theme {
+    background-image: url(../img/mode-sombre/fond-menu-header.jpg);
     background-size: cover;
     background-position: center;
     padding: 10px 15px;
     border: 2px solid #2D6A9F;
     border-radius: 6px;
     cursor: pointer;
+    
+}
+
+#menu-deroulant{
     display: none;
 }
 
+body.light #menu-deroulant, body.light #theme{
+    background-image: url(../img/mode-clair/fond-menu-header.jpeg);
+}
+
 /* ---------- Fond spécifique par page ---------- */
+
+
 body.accueil {
     background-image: url(../img/mode-sombre/fond-accueil.jpg);
+}
+
+body.light.accueil{
+    background-image: url(../img/mode-clair/fond-accueil.jpeg);
 }
 
 body.personnages {
     background-image: url(../img/mode-sombre/fond-classes.jpg);
 }
 
+body.light.personnages{
+    background-image: url(../img/mode-clair/fond-classes.jpeg);
+}
+
 body.monstres {
     background-image: url(../img/mode-sombre/fond-monstres.jpg);
+}
+
+body.light.monstres {
+    background-image: url(../img/mode-clair/fond-monstres.jpeg);
 }
 
 /* ---------- Contenu ---------- */
@@ -106,6 +140,11 @@ aside {
     border-radius: 14px;
     color: #000000;
     border-left: 14px solid #a52a2a;
+}
+
+body.light article, body.light aside{
+    background-color: #ffe4c4;
+    border-color: #ff0000;
 }
 
 .photos {
@@ -131,6 +170,12 @@ footer {
     text-align: center;
 }
 
+body.light footer{
+    background-image: url(../img/mode-clair/fond-footer.jpeg);
+    color:#000000;
+    text-align: center;
+}
+
 footer > ul {
     list-style: none;
     color: #a52a2a;
@@ -147,6 +192,10 @@ footer > ul > li {
     text-align: center;
     border-radius: 999px;
     color: #a52a2a;
+}
+
+body.light footer > ul > li {
+    background-image: url(../img/mode-clair/fond-menu-footer.jpeg);
 }
 
 footer a {

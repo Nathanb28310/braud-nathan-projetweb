@@ -9,12 +9,15 @@
     <link rel="icon" href="img/logo-godot.jpg">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body class="personnages">
-    <header>
+    <header class="entete">
         <h1>The Tower</h1>
-        <nav>
+        <button id="theme" type="button">Changer le thème</button>
+        <button id="menu-deroulant" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+        <nav class="menu" id="menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="personnages.html">Personnages</a></li>
