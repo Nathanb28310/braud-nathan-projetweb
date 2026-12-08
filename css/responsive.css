@@ -24,19 +24,27 @@
     header,
     footer {
         position: static;
+        align-self: center;
     }
 
-    nav ul {
+    .entete {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .menu ul {
         flex-direction: column;
         gap: 8px;
         margin: 8px 0;
     }
 
-    nav ul li {
+    .menu ul li {
         width: 100%;
     }
 
-    nav a {
+    .menu a {
         display: block;
         text-align: center;
         padding: 12px 14px;
@@ -111,4 +119,24 @@
         border-radius: 20px;
         word-break: break-word; /*permet au texte de faire un retour a la ligne*/
     }
+    
+    #menu-deroulant {
+        margin : 24px 24px;
+        border-radius: 6px;
+        border: 2px solid #2D6A9F;
+        display: block;
+        font-size: 1.1rem;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .menu.ouverte {
+        display: flex;
+        margin-top: 16px;
+    }
+
 }

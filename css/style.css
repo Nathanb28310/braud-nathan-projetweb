@@ -45,7 +45,7 @@ h2 {
     color: brown;
 }
 
-nav ul {
+.menu ul {
     list-style: none;
     padding: 0;
     display: flex;
@@ -55,7 +55,7 @@ nav ul {
     justify-content: center;
 }
 
-nav a {
+.menu a {
     font-size: 1rem;
     background-image: url(../img/fond-menu-header.jpg);
     background-size: cover;
@@ -69,8 +69,19 @@ nav a {
     transition: all 1s ease;
 }
 
-nav a:hover {
+.menu a:hover {
     color: #ff0000;
+}
+
+#menu-deroulant {
+    background: url(../img/fond-menu-header.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 15px;
+    border: 2px solid #2D6A9F;
+    border-radius: 6px;
+    cursor: pointer;
+    display: none;
 }
 
 /* ---------- Fond spécifique par page ---------- */
