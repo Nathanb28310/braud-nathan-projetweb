@@ -19,7 +19,7 @@ textarea {
 
 /* ---------- En-tête et menu ---------- */
 header {
-    background-image: url(../img/fond-titre.jpg);
+    background-image: url(../img/mode-sombre/fond-titre.jpg);
 }
 
 header,
@@ -57,7 +57,7 @@ h2 {
 
 .menu a {
     font-size: 1rem;
-    background-image: url(../img/fond-menu-header.jpg);
+    background-image: url(../img/mode-sombre/fond-menu-header.jpg);
     background-size: cover;
     background-position: center;
     display: inline-block;
@@ -74,7 +74,7 @@ h2 {
 }
 
 #menu-deroulant {
-    background: url(../img/fond-menu-header.jpg);
+    background: url(../img/mode-sombre/fond-menu-header.jpg);
     background-size: cover;
     background-position: center;
     padding: 10px 15px;
@@ -86,15 +86,15 @@ h2 {
 
 /* ---------- Fond spécifique par page ---------- */
 body.accueil {
-    background-image: url(../img/fond-accueil.jpg);
+    background-image: url(../img/mode-sombre/fond-accueil.jpg);
 }
 
 body.personnages {
-    background-image: url(../img/fond-classes.jpg);
+    background-image: url(../img/mode-sombre/fond-classes.jpg);
 }
 
 body.monstres {
-    background-image: url(../img/fond-monstres.jpg);
+    background-image: url(../img/mode-sombre/fond-monstres.jpg);
 }
 
 /* ---------- Contenu ---------- */
@@ -126,7 +126,7 @@ a {
 
 /* ---------- Pied de page ---------- */
 footer {
-    background-image: url(../img/fond-footer.jpg);
+    background-image: url(../img/mode-sombre/fond-footer.jpg);
     color: #B8C7D9;
     text-align: center;
 }
@@ -139,7 +139,7 @@ footer > ul {
 footer > ul > li {
     display: inline-block;
     padding: 10px;
-    background-image: url(../img/fond-menu-footer.jpg);
+    background-image: url(../img/mode-sombre/fond-menu-footer.jpg);
     background-size: cover;
     background-position: center;
     background-color: #1E2B3A;
