@@ -113,14 +113,6 @@ body.monstres {
 
 /* ---------- Contenu ---------- */
 
-.boutons{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 24px;
-    padding-bottom: 24px;
-}
-
 article,
 aside {
     margin: 48px 24px;
@@ -243,52 +235,55 @@ summary {
 
 /* ---------- Monstres ---------- */
 .monstre-vert-clair {
-    border-color: #008000;
-    box-shadow: #008000 10px 5px 20px;
+    border-color: #008000 !important;
+    box-shadow: #008000 10px 5px 20px !important;
 }
 
 .monstre-vert-fonce {
-    border-color: #006400;
-    box-shadow: #006400 10px 5px 20px;
+    border-color: #006400 !important;
+    box-shadow: #006400 10px 5px 20px !important;
 }
 
 .monstre-noir {
-    border-color: #000000;
-    box-shadow: #000000 10px 5px 20px;
+    border-color: #000000 !important;
+    box-shadow: #000000 10px 5px 20px !important;
 }
 
 .monstre-blanc {
-    border-color: #ffffff;
-    box-shadow: #ffffff 10px 5px 20px;
+    border-color: #ffffff !important;
+    box-shadow: #ffffff 10px 5px 20px !important;
 }
 
 .monstre-violet {
-    border-color: #4B00EB;
-    box-shadow: #4B00EB 10px 5px 20px;
+    border-color: #4B00EB !important;
+    box-shadow: #4B00EB 10px 5px 20px !important;
 }
 
 .monstre-gris {
-    border-color: #303030;
-    box-shadow: #303030 10px 5px 20px;
+    border-color: #303030 !important;
+    box-shadow: #303030 10px 5px 20px !important;
 }
 
 .monstre-jaune {
-    border-color: #ffff00;
-    box-shadow: #ffff00 10px 5px 20px;
+    border-color: #ffff00 !important;
+    box-shadow: #ffff00 10px 5px 20px !important;
 }
 
 .monstre-orange {
-    border-color: #ffa500;
-    box-shadow: #ffa500 10px 5px 20px;
+    border-color: #ffa500 !important;
+    box-shadow: #ffa500 10px 5px 20px !important;
 }
 
 .monstre-rouge-jaune {
-    border-color: #a52a2a;
-    box-shadow: #ffff00 10px 5px 20px;
+    border-color: #a52a2a !important;
+    box-shadow: #ffff00 10px 5px 20px !important;
 }
 
+
+
+
 body.light {
-   
+
     h1, h2{
         color:red;
     }
@@ -330,6 +325,11 @@ body.light {
         height: 2px;
         background-color: #a9a9a9;
     }
+
+    main h2 ~ p{
+        color: purple;
+    }
+    
 }
 
 body.light.accueil{
@@ -343,3 +343,4 @@ body.light.personnages{
 body.light.monstres {
         background-image: url(../img/mode-clair/fond-monstres.jpeg);
     }
+    
