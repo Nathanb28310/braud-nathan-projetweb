@@ -127,15 +127,4 @@
         font-size: 1.1rem;
     }
 
-    .menu {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-    }
-
-    .menu.ouverte {
-        display: flex;
-        margin-top: 16px;
-    }
-
 }
