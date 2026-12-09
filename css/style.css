@@ -96,6 +96,14 @@ h2 {
 }
 
 
+.boutons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding-bottom: 24px;
+}
+
 /* ---------- Fond spécifique par page ---------- */
 
 
@@ -109,6 +117,10 @@ body.personnages {
 
 body.monstres {
     background-image: url(../img/mode-sombre/fond-monstres.jpg);
+}
+
+body.faq{
+    background-image: url(../img/mode-sombre/fond-faq.jpeg);
 }
 
 /* ---------- Contenu ---------- */
@@ -285,7 +297,7 @@ summary {
 body.light {
 
     h1, h2{
-        color:red;
+        color:#ff0000;
     }
 
     header{
@@ -326,8 +338,8 @@ body.light {
         background-color: #a9a9a9;
     }
 
-    main h2 ~ p{
-        color: purple;
+    h2 + hr + p{
+        color: #800080;
     }
     
 }
@@ -343,4 +355,8 @@ body.light.personnages{
 body.light.monstres {
         background-image: url(../img/mode-clair/fond-monstres.jpeg);
     }
+
+body.light.faq{
+    background-image: url(../img/mode-clair/fond-faq.jpeg);
+}
     

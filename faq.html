@@ -9,23 +9,45 @@
     <link rel="icon" href="img/logo-godot.jpg">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/script.js" defer></script>
 </head>
-<body>
-    <header>
+<body class="faq">
+    <header class="entete">
         <h1>The Tower</h1>
-        <nav>
+        <div class="boutons">
+        <button id="theme" type="button">Changer le thème</button>
+        <button id="menu-deroulant" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+        </div>    
+        <nav class="menu" id="menu">
             <ul>
-                <li><a href="index.html">Accueil</a></li>
+                <li ><a href="index.html">Accueil</a></li>
                 <li><a href="personnages.html">Personnages</a></li>
                 <li><a href="monstres&boss.html">Monstres & Boss</a></li>
                 <li><a href="faq.html">FAQ</a></li>
             </ul>
         </nav>
-
     </header>
     <main>
-    </main>
+        <section id="reservation">
+      <h2>FAQ</h2>
+      <form action="/question" method="post">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
 
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email"  placeholder="Votre email" required>
+        <label for="message">Votre question</label>
+        <textarea id="message" name="message" rows="3"></textarea>
+
+        <p>
+          <input type="checkbox" id="lettre" name="lettre">
+          <label for="lettre">Recevoir le programme</label>
+        </p>
+
+        <button type="submit">Poser la question</button>
+      </form>
+    </section>
+    </main>
     <footer>
         <p>Site réalisé par Nathan Braud :</p>
         <ul>
