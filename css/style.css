@@ -5,8 +5,13 @@
     --blue-grey : #4E6E8E;
     --brown : #a52a2a;
     --grey : #7A828E;
-    --white-grey : #B8C7D9;
+    --white : #ffffff;
     --aqua : #00e5ff;
+    --yellow : #ffff00;
+    --green : #008000;
+    --darkgreen : #006400;  
+    --purple : #4B00EB;
+    --orange : #ffa500;
 }
 
 *{
@@ -179,7 +184,7 @@ footer {
 
 footer > ul {
     list-style: none;
-    color: #a52a2a;
+    color: var(--brown);
 }
 
 footer > ul > li {
@@ -189,13 +194,13 @@ footer > ul > li {
     background-size: cover;
     background-position: center;
     background-color: #1E2B3A;
-    border: 2px solid #4E6E8E;
+    border: 2px solid var(--blue-grey);
     text-align: center;
     border-radius: 999px;
-    color: #a52a2a;
+    color: var(--brown);
 }
 footer a {
-    color: #00e5ff;
+    color: var(--aqua);
 }
 
 /* ---------- Details & summary ---------- */
@@ -211,7 +216,7 @@ summary {
 }
 
 .classes[open] .perso {
-    color: #a52a2a;
+    color: var(--brown);
 }
 
 .classes .perso::marker {
@@ -243,49 +248,49 @@ summary {
 }
 
 #Nathan {
-    border-color: #a62b2b;
-    box-shadow: #a52a2a 10px 5px 20px;
+    border-color: var(--brown);
+    box-shadow: var(--brown) 10px 5px 20px;
 }
 
 #Paul {
-    border-color: #ffff00;
-    box-shadow: #ffff00 10px 5px 20px;
+    border-color: var(--yellow);
+    box-shadow: var(--yellow) 10px 5px 20px;
 }
 
 #Baptiste {
-    border-color: #87ceeb;
-    box-shadow: #87ceeb 10px 5px 20px;
+    border-color: var(--skyblue);
+    box-shadow: var(--skyblue) 10px 5px 20px;
 }
 
 #Maelle {
-    border-color: #ffffff;
-    box-shadow: #ffffff 10px 5px 20px;
+    border-color: var(--white);
+    box-shadow: var(--white) 10px 5px 20px;
 }
 
 /* ---------- Monstres ---------- */
 .monstre-vert-clair {
-    border-color: #008000 !important;
-    box-shadow: #008000 10px 5px 20px !important;
+    border-color: var(--green) !important;
+    box-shadow: var(--green)  10px 5px 20px !important;
 }
 
 .monstre-vert-fonce {
-    border-color: #006400 !important;
-    box-shadow: #006400 10px 5px 20px !important;
+    border-color: var(--darkgreen) !important;
+    box-shadow: var(--darkgreen) 10px 5px 20px !important;
 }
-
+s
 .monstre-noir {
-    border-color: #000000 !important;
-    box-shadow: #000000 10px 5px 20px !important;
+    border-color: var(--black) !important;
+    box-shadow: var(--black) 10px 5px 20px !important;
 }
 
 .monstre-blanc {
-    border-color: #ffffff !important;
-    box-shadow: #ffffff 10px 5px 20px !important;
+    border-color: var(--white) !important;
+    box-shadow: var(--white) 10px 5px 20px !important;
 }
 
 .monstre-violet {
-    border-color: #4B00EB !important;
-    box-shadow: #4B00EB 10px 5px 20px !important;
+    border-color: var(--purple) !important;
+    box-shadow: var(--purple) 10px 5px 20px !important;
 }
 
 .monstre-gris {
@@ -294,18 +299,18 @@ summary {
 }
 
 .monstre-jaune {
-    border-color: #ffff00 !important;
-    box-shadow: #ffff00 10px 5px 20px !important;
+    border-color: var(--yellow) !important;
+    box-shadow: var(--yellow) 10px 5px 20px !important;
 }
 
 .monstre-orange {
-    border-color: #ffa500 !important;
-    box-shadow: #ffa500 10px 5px 20px !important;
+    border-color: var(--orange) !important;
+    box-shadow: var(--orange) 10px 5px 20px !important;
 }
 
 .monstre-rouge-jaune {
-    border-color: #a52a2a !important;
-    box-shadow: #ffff00 10px 5px 20px !important;
+    border-color: var(--brown) !important;
+    box-shadow: var(--yellow) 10px 5px 20px !important;
 }
 
 /*------------------ FAQ ------------------*/
@@ -326,7 +331,7 @@ form {
 body.light {
 
     h1, h2{
-        color:#ff0000;
+        color: var(--red);
     }
 
     header{
@@ -339,7 +344,7 @@ body.light {
 
     article, aside{
     background-color: #ffe4c4;
-    border-color: #ff0000;
+    border-color: var(--red);
     }
 
     #menu-deroulant, #theme{
@@ -348,12 +353,12 @@ body.light {
 
     footer > ul > li {
         background-image: url(../img/mode-clair/fond-menu-footer.jpeg);
-        color: #ff0000;
+        color: var(--red);
     }
 
     footer{
         background-image: url(../img/mode-clair/fond-footer.jpeg);
-        color:#000000;
+        color: var(--black);
         text-align: center;
     }
 
