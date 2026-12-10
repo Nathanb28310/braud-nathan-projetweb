@@ -173,7 +173,7 @@ a {
     text-decoration: none;
 }
 
-img{
+.img-reduite-centree{
     display: block;
     margin: 0 auto;
     width: 80%;         
@@ -328,6 +328,7 @@ form {
   gap: 6px; 
   max-width: 560px; 
   padding: 28px;
+  margin: 0 auto;
   background: #4E6E8E; 
   background-image: url(../img/mode-sombre/fond-faq.jpeg);
   background-size: cover;
