@@ -24,7 +24,8 @@ button {
     border: 1px solid #111;
     padding: 12px;
     border-radius: 6px;
-    cursor: pointer
+    cursor: pointer;
+    animation: pulse infinite 1s;
 }
 
 img {
@@ -36,14 +37,19 @@ summary:focus-visible {
     outline: 3px solid #4b00eb
 }
 
-figure {
-    margin: 0;
+.carte {
     background: white;
-    padding: 12px
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 12px;
+    transition: all 0.5s ease;
 }
 
-.galerie{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 20px;
+.carte:hover{
+    transform: translateY(-8px);
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
 }
