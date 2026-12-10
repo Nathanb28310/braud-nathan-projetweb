@@ -192,6 +192,10 @@ a {
 
 }
 
+.telechargement{
+    display: flex;
+    justify-content: center;
+}
 
 /* ---------- Pied de page ---------- */
 footer {
