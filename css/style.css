@@ -86,7 +86,7 @@ h2 {
     justify-content: center;
 }
 
-.menu a, input{
+.menu a, input, textarea, button{
     font-size: 1rem;
     background-image: url(../img/mode-sombre/fond-menu-header.jpg);
     background-size: cover;
@@ -338,7 +338,7 @@ body.light {
     background-image: url(../img/mode-clair/fond-titre.jpeg);
     }
 
-    .menu a, input{
+    .menu a, input, textarea, button{
     background-image: url(../img/mode-clair/fond-menu-header.jpeg);
     }
 
