@@ -119,6 +119,12 @@
         border-radius: 20px;
         word-break: break-word; /*permet au texte de faire un retour a la ligne*/
     }
+
+    .boutons{
+        display: flex;
+        gap: 20px;
+        padding: 0 0 020px;
+    }
     
     #menu-deroulant, #theme {
         border-radius: 6px;
@@ -127,4 +133,14 @@
         font-size: 1.1rem;
     }
 
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .menu.ouverte {
+        display: flex;
+        margin-top: 16px;
+    }
 }
