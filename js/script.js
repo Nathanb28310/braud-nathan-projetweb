@@ -3,7 +3,7 @@ const menu = document.querySelector("#menu");
 const bouton_theme = document.querySelector("#theme");
 
 const photo = document.querySelector("#photo-monstre");
-const images = ["img/monstres&boss/Gobelin.jpeg", 
+const images = ["img/monstres&boss/gobelin.jpeg", 
     "img/monstres&boss/ogre.jpeg", 
     "img/monstres&boss/spider.jpeg",
     "img/monstres&boss/skull.jpeg",
