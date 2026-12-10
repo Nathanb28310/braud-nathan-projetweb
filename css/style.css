@@ -173,6 +173,15 @@ a {
     text-decoration: none;
 }
 
+img{
+    display: block;
+    margin: 0 auto;
+    width: 80%;         
+    max-width: 800px;   
+    height: auto;
+    border: 2px solid var(--blue-grey);
+}
+
 /* ---------- Pied de page ---------- */
 footer {
     background-image: url(../img/mode-sombre/fond-footer.jpg);
