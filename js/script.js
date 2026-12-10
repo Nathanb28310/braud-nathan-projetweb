@@ -48,7 +48,7 @@ nextbtn.addEventListener("click", () => {
     UpdateImage(index);
 });
 
-function UpdateImage() {
+function UpdateImage(index) {
     photo.src = images[index];
     photo.alt = description[index];
     description_images.textContent = photo.alt
