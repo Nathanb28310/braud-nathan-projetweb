@@ -32,16 +32,16 @@
       <h2>FAQ</h2>
       <form action="/question" method="post">
         <label for="nom">Nom</label>
-        <input type="text" id="nom" name="nom" required>
+        <input type="text" id="nom" name="nom" placeholder="Votre nom" required required>
 
         <label for="email">E-mail</label>
         <input type="email" id="email" name="email"  placeholder="Votre email" required>
         <label for="question">Votre question</label>
-        <textarea id="question" name="question" rows="3"></textarea>
+        <textarea id="question" name="question" rows="3" placeholder="Votre question" required></textarea>
 
         <p>
-          <input type="checkbox" id="lettre" name="lettre">
-          <label for="lettre">Ma question est importante (bug majeur...)</label>
+          <input type="checkbox" id="important" name="important">
+          <label for="important">Ma question est importante (bug majeur...)</label>
         </p>
 
         <button type="submit">Poser la question</button>

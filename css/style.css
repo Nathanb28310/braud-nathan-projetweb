@@ -100,7 +100,7 @@ h2 {
     
 }
 
-.menu a:hover, #menu-deroulant:hover, #theme:hover {
+.menu a:hover, #menu-deroulant:hover, #theme:hover, button:hover {
     color: var(--red);
 }
 
@@ -239,7 +239,7 @@ summary {
 .classes details[open] summary,
 .classes p,
 .classes li {
-    color: #a52a2a;
+    color: var(--brown);
 }
 
 .classes details summary::marker {
@@ -335,6 +335,7 @@ form {
   background-position: center;
   border-radius: 14px;
   margin-bottom: 24px;
+  caret-color: var(--red);
 }
 
 

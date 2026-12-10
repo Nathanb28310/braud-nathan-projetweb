@@ -3,6 +3,7 @@
 const photo = document.querySelector("#photo");
 const images = ["photo1.svg", "photo2.svg", "photo3.svg"];
 const description = ["Montagne", "Mer", "Forêt"];
+
 let index = 0;
 
 const prevbtn = document.querySelector("#precedent");
