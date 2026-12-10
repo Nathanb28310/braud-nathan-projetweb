@@ -163,6 +163,7 @@ aside {
 
 a {
     text-decoration: none;
+    color: var(--brown);
 }
 
 .img-reduite-centree{
@@ -221,6 +222,11 @@ footer > ul > li {
 footer a {
     color: var(--aqua);
 }
+
+footer > ul > li:hover{
+    transition: all 0.5s ease;
+    transform: translateY(-8px);}
+    
 
 /* ---------- Details & summary ---------- */
 details {
