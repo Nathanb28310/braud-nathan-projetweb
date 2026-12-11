@@ -93,7 +93,7 @@ h2 {
     justify-content: center;
 }
 
-.menu a, input, textarea, button{
+.menu a, input, textarea, button, .telechargement a{
     font-size: 1rem;
     background-image: url(../img/mode-sombre/fond-menu-header.jpg);
     background-size: cover;
@@ -200,12 +200,6 @@ a {
     }
 
 }
-
-.telechargement{
-    display: flex;
-    justify-content: center;
-}
-
 .carrousel-monstres{
     text-align: center;
     margin: 20px;
@@ -217,6 +211,20 @@ figure{
     align-items: center;
     gap: 20px; 
 }
+
+.telechargement{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.telechargement a:hover{
+    transition: all 0.5s ease;
+    transform: translateY(-8px);
+}
+
+
 
 /* ---------- Pied de page ---------- */
 footer {
@@ -390,7 +398,7 @@ body.light {
     background-image: url(../img/mode-clair/fond-titre.jpeg);
     }
 
-    .menu a, input, textarea, button{
+    .menu a, input, textarea, button, .telechargement a{
     background-image: url(../img/mode-clair/fond-menu-header.jpeg);
     }
 
