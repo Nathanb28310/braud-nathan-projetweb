@@ -28,6 +28,7 @@ const description = ["Image d'un gobelin",
                     "Image du Salopard",
                     "Image de Nathan et Paul"];
 
+
 const description_images = document.querySelector("#description-image-monstres");
 
 let index = 0;
@@ -39,17 +40,21 @@ const nextbtn = document.querySelector("#suivant");
 menu_deroulant.addEventListener("click", () => menu.classList.toggle("ouverte"));
 bouton_theme.addEventListener("click", () => document.body.classList.toggle("light"));
 
-prevbtn.addEventListener("click", () => {
-    index = (index - 1) < 0 ? (images.length - 1) : index - 1;
-    UpdateImage(index);
-});
-nextbtn.addEventListener("click", () => {
-    index = (index + 1) === images.length ? 0 : index + 1;
-    UpdateImage(index);
-});
+if (document.querySelector(".faq")) {
+    prevbtn.addEventListener("click", () => {
+        index = (index - 1) < 0 ? (images.length - 1) : index - 1;
+        UpdateImage(index);
+    });
+    nextbtn.addEventListener("click", () => {
+        index = (index + 1) === images.length ? 0 : index + 1;
+        UpdateImage(index);
+    });
 
-function UpdateImage(index) {
-    photo.src = images[index];
-    photo.alt = description[index];
-    description_images.textContent = photo.alt
+    function UpdateImage(index) {
+        photo.src = images[index];
+        photo.alt = description[index];
+        description_images.textContent = photo.alt
+    }
 }
+
+
