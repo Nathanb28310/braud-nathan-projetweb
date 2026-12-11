@@ -249,7 +249,7 @@ footer > ul > li {
     background-color: #1E2B3A;
     border: 2px solid var(--blue-grey);
     text-align: center;
-    border-radius: 999px;
+    border-radius: 25px;
     color: var(--brown);
 }
 footer a {
