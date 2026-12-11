@@ -16,6 +16,7 @@
 
 *{
     transition: all 1s ease;
+    box-sizing: border-box;
 }
 
 
@@ -106,9 +107,16 @@ h2 {
     
 }
 
-.menu a:hover, #menu-deroulant:hover, #theme:hover, button:hover {
+.menu a.active{
+    color: #0000ff;
+    border-color: #0000ff;
+}
+
+.menu a:hover, #menu-deroulant:hover, #theme:hover, button:hover{
     color: var(--red);
 }
+
+
 
 #menu-deroulant, #theme {
     background-image: url(../img/mode-sombre/fond-menu-header.jpg);
