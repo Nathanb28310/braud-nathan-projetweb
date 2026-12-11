@@ -40,7 +40,7 @@ const nextbtn = document.querySelector("#suivant");
 menu_deroulant.addEventListener("click", () => menu.classList.toggle("ouverte"));
 bouton_theme.addEventListener("click", () => document.body.classList.toggle("light"));
 
-if (document.querySelector(".faq")) {
+if (document.querySelector(".monstres")) {
     prevbtn.addEventListener("click", () => {
         index = (index - 1) < 0 ? (images.length - 1) : index - 1;
         UpdateImage(index);
