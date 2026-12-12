@@ -1,20 +1,20 @@
-:root{
-    --black : #000000;
-    --red : #ff0000;
-    --skyblue : #87ceeb;
-    --blue-grey : #4E6E8E;
-    --brown : #a52a2a;
-    --grey : #7A828E;
-    --white : #ffffff;
-    --aqua : #00e5ff;
-    --yellow : #ffff00;
-    --green : #008000;
-    --darkgreen : #006400;  
-    --purple : #4B00EB;
-    --orange : #ffa500;
+:root {
+    --black: #000000;
+    --red: #ff0000;
+    --skyblue: #87ceeb;
+    --blue-grey: #4E6E8E;
+    --brown: #a52a2a;
+    --grey: #7A828E;
+    --white: #ffffff;
+    --aqua: #00e5ff;
+    --yellow: #ffff00;
+    --green: #008000;
+    --darkgreen: #006400;
+    --purple: #4B00EB;
+    --orange: #ffa500;
 }
 
-*{
+* {
     transition: all 1s ease;
     box-sizing: border-box;
 }
@@ -60,7 +60,7 @@ footer {
     margin: 20px;
 }
 
-h1{
+h1 {
     font-size: 2.4rem;
     text-align: center;
     color: var(--brown);
@@ -72,15 +72,15 @@ h2 {
     color: var(--brown);
 }
 
-#menu-deroulant{
+#menu-deroulant {
     display: none;
 }
 
 .menu {
-        display: flex;
-        width: 100%;
-        flex-direction: column;
-    }
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
 
 
 .menu ul {
@@ -93,7 +93,11 @@ h2 {
     justify-content: center;
 }
 
-.menu a, input, textarea, button, .telechargement a{
+.menu a,
+input,
+textarea,
+button,
+.telechargement a {
     font-size: 1rem;
     background-image: url(../img/mode-sombre/fond-menu-header.jpg);
     background-size: cover;
@@ -104,21 +108,25 @@ h2 {
     color: var(--black);
     text-decoration: none;
     border-radius: 25px;
-    
+
 }
 
-.menu a.active{
+.menu a.active {
     color: #0000ff;
     border-color: #0000ff;
 }
 
-.menu a:hover, #menu-deroulant:hover, #theme:hover, button:hover{
+.menu a:hover,
+#menu-deroulant:hover,
+#theme:hover,
+button:hover {
     color: var(--red);
 }
 
 
 
-#menu-deroulant, #theme {
+#menu-deroulant,
+#theme {
     background-image: url(../img/mode-sombre/fond-menu-header.jpg);
     background-size: cover;
     background-position: center;
@@ -132,7 +140,8 @@ h2 {
 /* ---------- Fond spécifique par page ---------- */
 
 
-body.accueil, body.faq{
+body.accueil,
+body.faq {
     background-image: url(../img/mode-sombre/fond-accueil.jpg);
 }
 
@@ -175,51 +184,54 @@ a {
     color: var(--brown);
 }
 
-.img-reduite-centree{
+.img-reduite-centree {
     display: block;
     margin: 0 auto;
-    width: 80%;         
-    max-width: 400px;   
+    width: 80%;
+    max-width: 400px;
     height: auto;
     border: 2px solid var(--blue-grey);
 }
 
-.demo{
+.demo {
     display: flex;
     flex-direction: column;
-    a{
+
+    a {
         color: var(--red);
     }
 
-    button{
+    button {
         margin: 10px;
     }
-    button:hover{
+
+    button:hover {
         transition: all 0.5s ease;
         transform: translateY(-8px);
     }
 
 }
-.carrousel-monstres{
+
+.carrousel-monstres {
     text-align: center;
     margin: 20px;
 }
 
-figure{
-    display: flex; 
-    flex-direction: column; 
+figure {
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 20px; 
+    gap: 20px;
 }
 
-.telechargement{
+.telechargement {
     display: flex;
     justify-content: center;
     text-align: center;
     gap: 20px;
 }
 
-.telechargement a:hover{
+.telechargement a:hover {
     transition: all 0.5s ease;
     transform: translateY(-8px);
 }
@@ -235,12 +247,12 @@ footer {
 
 
 
-footer > ul {
+footer>ul {
     list-style: none;
     color: var(--brown);
 }
 
-footer > ul > li {
+footer>ul>li {
     display: inline-block;
     padding: 10px;
     background-image: url(../img/mode-sombre/fond-menu-footer.jpg);
@@ -252,14 +264,16 @@ footer > ul > li {
     border-radius: 25px;
     color: var(--brown);
 }
+
 footer a {
     color: var(--aqua);
 }
 
-footer > ul > li:hover{
+footer>ul>li:hover {
     transition: all 0.5s ease;
-    transform: translateY(-8px);}
-    
+    transform: translateY(-8px);
+}
+
 
 /* ---------- Details & summary ---------- */
 details {
@@ -328,7 +342,7 @@ summary {
 /* ---------- Monstres ---------- */
 .monstre-vert-clair {
     border-color: var(--green) !important;
-    box-shadow: var(--green)  10px 5px 20px !important;
+    box-shadow: var(--green) 10px 5px 20px !important;
 }
 
 .monstre-vert-fonce {
@@ -373,86 +387,93 @@ summary {
 
 /*------------------ FAQ ------------------*/
 form {
-  display: grid; 
-  gap: 6px; 
-  max-width: 560px; 
-  padding: 28px;
-  margin: 0 auto;
-  background: #4E6E8E; 
-  background-image: url(../img/mode-sombre/fond-faq.jpeg);
-  background-size: cover;
-  background-position: center;
-  border-radius: 14px;
-  margin-bottom: 24px;
-  caret-color: var(--red);
+    display: grid;
+    gap: 6px;
+    max-width: 560px;
+    padding: 28px;
+    margin: 0 auto;
+    background: #4E6E8E;
+    background-image: url(../img/mode-sombre/fond-faq.jpeg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 14px;
+    margin-bottom: 24px;
+    caret-color: var(--red);
 }
 
 
 body.light {
 
-    h1, h2{
+    h1,
+    h2 {
         color: var(--red);
     }
 
-    header{
-    background-image: url(../img/mode-clair/fond-titre.jpeg);
+    header {
+        background-image: url(../img/mode-clair/fond-titre.jpeg);
     }
 
-    .menu a, input, textarea, button, .telechargement a{
-    background-image: url(../img/mode-clair/fond-menu-header.jpeg);
+    .menu a,
+    input,
+    textarea,
+    button,
+    .telechargement a {
+        background-image: url(../img/mode-clair/fond-menu-header.jpeg);
     }
 
-    article, aside{
-    background-color: #ffe4c4;
-    border-color: var(--red);
+    article,
+    aside {
+        background-color: #ffe4c4;
+        border-color: var(--red);
     }
 
-    #menu-deroulant, #theme{
-    background-image: url(../img/mode-clair/fond-menu-header.jpeg);
+    #menu-deroulant,
+    #theme {
+        background-image: url(../img/mode-clair/fond-menu-header.jpeg);
     }
 
-    footer > ul > li {
+    footer>ul>li {
         background-image: url(../img/mode-clair/fond-menu-footer.jpeg);
         color: var(--red);
     }
 
-    footer{
+    footer {
         background-image: url(../img/mode-clair/fond-footer.jpeg);
         color: var(--black);
         text-align: center;
     }
 
     footer a {
-    color: #0000ff;
+        color: #0000ff;
     }
 
-    hr{
+    hr {
         border: none;
         height: 2px;
         background-color: #a9a9a9;
     }
 
-    h2 + hr + p{
+    h2+hr+p {
         color: #800080;
         align-items: center;
     }
 
-    form{
+    form {
         color: #0000ff;
         background-image: url(../img/mode-clair/fond-faq.jpeg);
     }
-    
+
 }
 
-body.light.accueil, body.light.faq{
-        background-image: url(../img/mode-clair/fond-accueil.jpeg);
-    }
+body.light.accueil,
+body.light.faq {
+    background-image: url(../img/mode-clair/fond-accueil.jpeg);
+}
 
-body.light.personnages{
-        background-image: url(../img/mode-clair/fond-classes.jpeg);
-    }
+body.light.personnages {
+    background-image: url(../img/mode-clair/fond-classes.jpeg);
+}
 
 body.light.monstres {
-        background-image: url(../img/mode-clair/fond-monstres.jpeg);
-    }
-    
+    background-image: url(../img/mode-clair/fond-monstres.jpeg);
+}

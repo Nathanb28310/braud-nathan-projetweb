@@ -3,8 +3,8 @@ const menu = document.querySelector("#menu");
 const bouton_theme = document.querySelector("#theme");
 
 const photo = document.querySelector("#photo-monstre");
-const images = ["img/monstres&boss/gobelin.jpeg", 
-    "img/monstres&boss/ogre.jpeg", 
+const images = ["img/monstres&boss/gobelin.jpeg",
+    "img/monstres&boss/ogre.jpeg",
     "img/monstres&boss/spider.jpeg",
     "img/monstres&boss/skull.jpeg",
     "img/monstres&boss/witch.jpeg",
@@ -15,18 +15,18 @@ const images = ["img/monstres&boss/gobelin.jpeg",
     "img/monstres&boss/titik.png",
     "img/monstres&boss/salopard.jpeg",
     "img/monstres&boss/Nathan-Paul.jpeg"];
-const description = ["Image d'un gobelin", 
-                    "Image d'un ogre", 
-                    "Image d'une araignée",
-                    "Image d'un squelette",
-                    "Image d'une sorcière",
-                    "Image d'un golem",
-                    "Image du Roi vampire",
-                    "Image de la Liche",
-                    "Image du Golem en adamantium",
-                    "Image de Titik l'enfant rapide",
-                    "Image du Salopard",
-                    "Image de Nathan et Paul"];
+const description = ["Image d'un gobelin",
+    "Image d'un ogre",
+    "Image d'une araignée",
+    "Image d'un squelette",
+    "Image d'une sorcière",
+    "Image d'un golem",
+    "Image du Roi vampire",
+    "Image de la Liche",
+    "Image du Golem en adamantium",
+    "Image de Titik l'enfant rapide",
+    "Image du Salopard",
+    "Image de Nathan et Paul"];
 
 
 const description_images = document.querySelector("#description-image-monstres");

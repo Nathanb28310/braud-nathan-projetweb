@@ -11,16 +11,17 @@
     <link rel="stylesheet" href="css/responsive.css">
     <script src="js/script.js" defer></script>
 </head>
+
 <body class="faq">
     <header class="entete">
         <h1>The Tower</h1>
         <div class="boutons">
-        <button id="theme" type="button">Changer le thème</button>
-        <button id="menu-deroulant" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
-        </div>    
+            <button id="theme" type="button">Changer le thème</button>
+            <button id="menu-deroulant" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+        </div>
         <nav class="menu" id="menu">
             <ul>
-                <li ><a href="index.html">Accueil</a></li>
+                <li><a href="index.html">Accueil</a></li>
                 <li><a href="personnages.html">Personnages</a></li>
                 <li><a href="monstres&boss.html">Monstres & Boss</a></li>
                 <li><a href="faq.html" class="active" aria-current="page">FAQ & Démo</a></li>
@@ -29,35 +30,37 @@
     </header>
     <main>
         <section>
-      <h2>FAQ</h2>
-      <form action="/question" method="post">
-        <label for="nom">Nom</label>
-        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+            <h2>FAQ</h2>
+            <form action="/question" method="post">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
 
-        <label for="email">E-mail</label>
-        <input type="email" id="email" name="email"  placeholder="Votre email" required>
-        <label for="question">Votre question</label>
-        <textarea id="question" name="question" rows="3" placeholder="Votre question" required></textarea>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Votre email" required>
+                <label for="question">Votre question</label>
+                <textarea id="question" name="question" rows="3" placeholder="Votre question" required></textarea>
 
-        <p>
-          <input type="checkbox" id="important" name="important">
-          <label for="important">Ma question est importante (bug majeur...)</label>
-        </p>
+                <p>
+                    <input type="checkbox" id="important" name="important">
+                    <label for="important">Ma question est importante (bug majeur...)</label>
+                </p>
 
-        <button type="submit">Poser la question</button>
-      </form>
+                <button type="submit">Poser la question</button>
+            </form>
         </section>
 
 
         <hr>
         <article class="demo">
-        <h2>Démo</h2>
-        <p>Si vous le souhaitez vous pouvez télécharger la dernière version de The Tower !</p>
-        <div class="telechargement">
-        <a href="version-download/The-Tower-windows.zip" download="The-Tower-windows">Télécharger la démo (version windows)</a>
-        <a href="version-download/The-Tower-linux.zip" download="The-Tower-linux">Télécharger la démo (version linux)</a>
-        </div>
-    </article>
+            <h2>Démo</h2>
+            <p>Si vous le souhaitez vous pouvez télécharger la dernière version de The Tower !</p>
+            <div class="telechargement">
+                <a href="version-download/The-Tower-windows.zip" download="The-Tower-windows">Télécharger la démo
+                    (version windows)</a>
+                <a href="version-download/The-Tower-linux.zip" download="The-Tower-linux">Télécharger la démo (version
+                    linux)</a>
+            </div>
+        </article>
 
     </main>
     <footer>
@@ -70,4 +73,5 @@
         </ul>
     </footer>
 </body>
+
 </html>
